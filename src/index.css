@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 236 14% 10%;
+  --primary: 236 14% 10%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 0 0% 96%;
+  --secondary-foreground: 236 14% 10%;
+  --cream: 40 100% 96%;
+  --gold: 44 100% 50%;
+  --border: 236 14% 90%;
+  --muted-foreground: 236 14% 40%;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: 236 14% 10%;
+    --foreground: 0 0% 100%;
+    --primary: 0 0% 100%;
+    --primary-foreground: 236 14% 10%;
+    --secondary: 236 14% 20%;
+    --secondary-foreground: 0 0% 100%;
+    --cream: 40 10% 20%;
+    --gold: 44 100% 50%;
+    --border: 236 14% 20%;
+    --muted-foreground: 236 14% 60%;
+  }
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-background text-foreground;
+}
